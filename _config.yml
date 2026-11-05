@@ -22,8 +22,10 @@ description: >- # this means to ignore newlines until "baseurl:"
   今後はnoteではなく、こちらで記事を書いていこうと思います。
 twitter_username: username
 github_username: expr-1782
-minimal_mistakes_skin: default
+theme: "minimal-mistakes-jekyll"
+minimal_mistakes_skin: "dark" # または "contrast" に設定
 search: true
+
 repository: expr-1782/blog
 # Build settings
 markdown: kramdown
@@ -33,7 +35,6 @@ permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
 paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
 include:
   - _pages
 
