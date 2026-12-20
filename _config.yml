@@ -23,7 +23,7 @@ description: >- # this means to ignore newlines until "baseurl:"
 twitter_username: username
 github_username: expr-1782
 theme: minimal-mistakes-jekyll
-minimal_mistakes_skin: "dark" # または "contrast" に設定
+skin: "dark" # または "contrast" に設定
 search: true
 
 repository: expr-1782/blog
